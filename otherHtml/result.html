@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Result-Page</title>
+    <link rel="stylesheet" href="../output.css" />
+    <script src="../result.js" defer></script>
+  </head>
+  <body class="bg-CodeNeutral900 text-CodeNeutral0 p-4 font-Sora-R">
+    <header>
+      <div class="icons flex items-end justify-between mb-10">
+        <img
+          src="../../typing-speed-test-main/assets/images/logo-small.svg"
+          alt="logo-small"
+        />
+        <div class="flex gap-2">
+          <div>
+            <img
+              src="../../typing-speed-test-main/assets/images/icon-personal-best.svg"
+              alt="cup icon"
+            />
+          </div>
+
+          <div>
+            <p class="">
+              Best: <span><span>92</span> WPM</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="flex flex-col items-center justify-center gap-4 relative">
+        <div class="iconCompleted">
+          <img
+            src="../../typing-speed-test-main/assets/images/icon-completed.svg"
+            alt="icon-completed"
+            class=" "
+          />
+        </div>
+
+        <div class="text-center">
+          <h1 class="text-2xl font-Sora-B">Baseline Established!</h1>
+          <p class="text-CodeNeutral500 min-w-[30ch]">
+            You've set the bar. Now the real challenge begins-time to beat it.
+          </p>
+        </div>
+        <img
+          src="../../typing-speed-test-main/assets/images/pattern-star-2.svg"
+          alt=""
+          class="absolute top-2 left-0 w-6"
+        />
+      </div>
+      <div class="mt-4 scores">
+        <div
+          class="mb-4 wpmResult border-CodeNeutral500 border border-solid rounded-md p-4 text-xl"
+        >
+          <h1 class="text-CodeNeutral500">WPM:</h1>
+          <p class="font-Sora-B" id="resultwpm">85</p>
+        </div>
+        <div
+          class="mb-4 wpmResult border-CodeNeutral500 border border-solid rounded-md p-4 text-xl"
+        >
+          <h1 class="text-CodeNeutral500">Accuracy:</h1>
+          <p class="font-Sora-B" id="resultAccuracy">90%</p>
+        </div>
+        <div
+          class="mb-4 wpmResult border-CodeNeutral500 border border-solid rounded-md p-4 text-xl"
+        >
+          <h1 class="text-CodeNeutral500">Characters:</h1>
+          <p class="font-Sora-B" id="resultCharacters">120/5</p>
+        </div>
+      </div>
+      <div
+        id="button"
+        class="button flex bg-CodeNeutral0 gap-2 justify-center w-fit m-auto items-center p-2 rounded-lg text-CodeNeutral900"
+      >
+        <button class="font-Sora-B">Beat This Score</button>
+        <img
+          src="../../typing-speed-test-main/assets/images/icon-restart.svg"
+          alt=""
+          style="filter: invert(1)"
+        />
+      </div>
+    </main>
+    <img
+      src="../../typing-speed-test-main/assets/images/pattern-star-1.svg"
+      alt="pattern2"
+      class="absolute right-4 w-8"
+    />
+  </body>
+</html>

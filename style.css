@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: Sora-B;
+  src: url(../typing-speed-test-main/assets/fonts/Sora/static/Sora-Bold.ttf);
+}
+@font-face {
+  font-family: Sora-M;
+  src: url(../typing-speed-test-main/assets/fonts/Sora/static/Sora-SemiBold.ttf);
+}
+@font-face {
+  font-family: Sora-R;
+  src: url(../typing-speed-test-main/assets/fonts/Sora/static/Sora-Regular.ttf);
+}
+
+option {
+  list-style: circle;
+}
+.starter {
+  backdrop-filter: blur(4px);
+}
+
+.iconCompleted {
+  background-color: green;
+  box-shadow:
+    0 0 4px 8px green,
+    0 0 15px 12px green;
+  border-radius: 50%;
+}
+/* box-shadow: offset-x offset-y blur-radius spread-radius color */

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tying Test</title>
+    <link rel="stylesheet" href="./output.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body class="bg-CodeNeutral900 text-CodeNeutral0 p-4 font-Sora-R">
+    <header>
+      <div class="icons flex items-end justify-between mb-4">
+        <img
+          src="../typing-speed-test-main/assets/images/logo-small.svg"
+          alt="logo-small"
+        />
+        <div class="flex gap-2">
+          <div>
+            <img
+              src="../typing-speed-test-main/assets/images/icon-personal-best.svg"
+              alt="cup icon"
+            />
+          </div>
+
+          <div>
+            <p class="">
+              Best: <span><span>92</span> WPM</span>
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="stats flex justify-between text-center text-CodeNeutral400 mb-2"
+      >
+        <div>
+          WPM: <br />
+          <span class="font-Sora-B text-CodeNeutral0 wpm">0</span>
+        </div>
+        <div>
+          ACCURACY: <br />
+          <span class="font-Sora-B text-CodeNeutral0" id="accuracy">100%</span>
+        </div>
+        <div class="timer">
+          TIME: <br />
+          <span class="font-Sora-B text-CodeNeutral0"></span>
+            <span class="minutes">0</span>:<span class="seconds">60</span></span
+          >
+        </div>
+      </div>
+      <div class="categories flex gap-4 text-center">
+        <select
+          name="difficulty"
+          id="difficulty"
+          class="flex-1 bg-CodeNeutral900 border-CodeNeutral0 border rounded-md"
+        >
+          <option class="text-center list-disc" value="easy">Easy</option>
+          <option class="text-center list-disc" value="medium">Medium</option>
+          <option class="text-center list-disc" value="hard">Hard</option>
+        </select>
+
+        <select
+          name="Time"
+          id="Time"
+          class="flex-1 bg-CodeNeutral900 border-CodeNeutral0 border rounded-md"
+        >
+          <option class="text-center" value="60s">Timed(60s)</option>
+          <option class="text-center" value="Passage">Passage(No limit)</option>
+        </select>
+      </div>
+    </header>
+    <main class="relative">
+      <div class="text text-2xl mt-6"></div>
+      <input
+        type="text"
+        id="textInput"
+        class="opacity-0 absolute pointer-events-none"
+      />
+      <div
+        class="starter text-lg absolute inset-0 flex flex-col justify-center items-center"
+      >
+        <button class="bg-CodeBlue600 text-white p-2 rounded-md">
+          Start Typing Test
+        </button>
+        <p class="">Or click the test and start typing</p>
+      </div>
+    </main>
+  </body>
+</html>
